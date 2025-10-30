@@ -1,7 +1,7 @@
 public class MyApp : Gtk.Application {
     public MyApp() {
         Object(
-            application_id: "io.github.yourusername.yourrepositoryname",
+            application_id: "io.github.golaughlin.hello_world_gtk_vala",
             flags: ApplicationFlags.DEFAULT_FLAGS
         );
     }
